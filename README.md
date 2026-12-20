@@ -35,7 +35,7 @@ Module objectives will be addressed by completing the four tasks outlined below.
 ### Problem 1: Exploring Petal Length  
 Explore petal length distributions by plotting histograms, superimposing normal distribution curves, reporting key statistics and commenting on the findings for the complete dataset and each species.  
 ### Problem 2: Correlation Between Petal Length and Petal Width  
-Investigate the relationship between petal length and petal width using Pearson correlation coefficinet for the complete dataset and each species.  
+Investigate the relationship between petal length and petal width using the Pearson correlation coefficient for the complete dataset and each species.  
 ### Problem 3: Comparing Species Using t-Tests  
 Investigate differences in mean petal length and petal width between each pair of Iris species using t-tests.  
 ### Problem 4: Comparing the Species Using ANOVA  
@@ -55,7 +55,9 @@ Investigate differences in mean petal length and petal width across the three sp
 
 ## Running the notebook
 
-To run `problems.ipynb` you can follow these steps:
+This project was developed using Python 3.12.7.
+
+To run `problems.ipynb` ,you can follow these steps:
 
 
 1. Clone the repository
@@ -72,17 +74,17 @@ cd applied-statistics
 pip install -r requirements.txt
 ```
 
-4. Open file `problems.ipynb` Jupyter notebook and run the tasks.
-```bash
-problems.ipynb
-```
+4. Open the Jupyter notebook  `problems.ipynb` and run the tasks.
+
 
 ## Acknowledgement of AI Assistance
 
+[ChatGPT](https://chatgpt.com/) was used as a learning and programming aid throughout this assessment to assist with understanding statistical concepts, code guidance, debugging and reviewing explanations.
+
 [ChatGPT](https://chatgpt.com/) was used to review this README file and provide feedback on its structure, grammar, wording and technical accuracy. ChatGPT was specifically asked to provide feedback and suggest improvements rather than rewrite the README, in order to retain my own wording and writing style. All suggested changes were reviewed by the author.
-```
-https://chatgpt.com/share/6b1c1873-079c-83ed-acfc-fad2d02cd957
-```
+
+[ChatGPT - README Review](https://chatgpt.com/share/6b1c1873-079c-83ed-acfc-fad2d02cd957)
+
 
 
 
